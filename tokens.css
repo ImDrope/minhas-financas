@@ -1,0 +1,25 @@
+/* Gerado de specs/design.md. Use scripts/generate-tokens.mjs. */
+:root {
+  --background: #011712;
+  --background-top: #001913;
+  --surface: #083228;
+  --surface-secondary: #162522;
+  --navigation: #023B32;
+  --accent: #1DE8C4;
+  --selection: #17B399;
+  --text-primary: #CEE8E2;
+  --text-secondary: #9BB4AD;
+  --font-family: Urbanist, system-ui, sans-serif;
+  --page-margin: 20px;
+  --text-page: 22px;
+  --text-section: 18px;
+  --text-balance: 36px;
+  --text-record: 0.9375rem;
+  --leading-record: 1.25rem;
+  --text-meta: 0.8125rem;
+  --leading-meta: 1.125rem;
+  --text-chart-label: 0.75rem;
+  --leading-chart-label: 1.125rem;
+  --radius-control: 14px;
+  --radius-card: 20px;
+}
